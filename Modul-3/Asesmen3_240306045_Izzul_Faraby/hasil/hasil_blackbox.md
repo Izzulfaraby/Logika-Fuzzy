@@ -19,4 +19,4 @@
 | TC-17 | Simetri terhadap target 6,0 | 4.8 / 5.1 | koreksi(4,8; 5,1) = -koreksi(7,2; 6,9) | Koreksi +86.06 (Naikkan Kuat); TERLALU RENDAH; MENURUN | **PASS** |
 | TC-18 | Delta ekstrem +14 | 14.0 / 0.0 | Turunkan Kuat (<= -75) | Koreksi -86.06 (Turunkan Kuat); TERLALU TINGGI; MENINGKAT | **PASS** |
 | TC-19 | Batas stabilitas tren (delta = -0,10) | 3.5 / 3.6 | Diterima; tren STABIL, koreksi positif | Koreksi +65.12 (Naikkan Sedang); TERLALU RENDAH; STABIL | **PASS** |
-| TC-20 | Waktu respon inferensi | 6.0 / 5.7 | Selesai < 1 detik (NFR) | 0.06 ms (koreksi -30.0) | **PASS** |
+| TC-20 | Waktu respon inferensi | 6.0 / 5.7 | Selesai < 1 detik (NFR) | 0.07 ms (koreksi -30.0) | **PASS** |
